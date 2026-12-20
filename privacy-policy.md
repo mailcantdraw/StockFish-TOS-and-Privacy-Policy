@@ -1,6 +1,6 @@
 # Privacy Policy
 
-**[BOT NAME]** ("the Bot")
+**StockFish** ("the Bot")
 **Last updated:** December 19, 2026
 
 This policy explains what data the Bot handles and why.
@@ -50,4 +50,4 @@ We may update this policy from time to time. The "Last updated" date above shows
 
 ## 9. Contact
 
-Questions or requests about this policy: **[CONTACT EMAIL]**
+Questions or requests about this policy: **mail123manman@gmail.com**
