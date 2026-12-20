@@ -1,6 +1,6 @@
 # Terms of Service
 
-**[BOT NAME]** ("the Bot")
+**StockFish** ("the Bot")
 **Last updated:** December 19, 2026
 
 By adding or interacting with the Bot, you agree to these Terms. If you don't agree, remove the Bot from your server or don't use it.
@@ -41,7 +41,7 @@ To the maximum extent permitted by law, the operator of the Bot is not liable fo
 
 ## 8. Privacy
 
-How the Bot handles data is described in our Privacy Policy: [PRIVACY POLICY URL].
+How the Bot handles data is described in our Privacy Policy: https://github.com/mailcantdraw/StockFish-TOS-and-Privacy-Policy/blob/main/privacy-policy.md.
 
 ## 9. Changes
 
@@ -49,4 +49,4 @@ We may update these Terms from time to time. The "Last updated" date above shows
 
 ## 10. Contact
 
-Questions about these Terms: **[CONTACT EMAIL]**
+Questions about these Terms: **mail123manman@gmail.com**
